@@ -49,4 +49,4 @@ The source code is MIT-licensed. SkillCorner data retains its own terms. The sou
 
 Raw data, per-sequence CSVs, reconstructed tracking pages and reviewer notes are not included in this source ZIP and are ignored by Git. Generate them locally. See `docs/METHODS.md` and `docs/VERIFICATION.md` for assumptions and checks.
 
-Before submitting, add the public repository URL (the published video is already linked) to `submission_metadata.json`, adapt the wording to your own explanation, and follow `docs/SUBMISSION_CHECKLIST.md`. A draft narration is provided; it is not a completed video.
+The [public repository](https://github.com/arvindnair-04/Defensive_Sequence_Review) and [three-minute presentation](https://youtu.be/N1XEhCwh3sc) are published and linked in `submission_metadata.json`. See `docs/SUBMISSION_CHECKLIST.md` for the remaining submission checks. The narration script is retained as supporting documentation; the published video is the presentation deliverable.
